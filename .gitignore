@@ -1,0 +1,21 @@
+# Only the reviewed source, documentation and synthetic tests belong here.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/skills/
+!/skills/pixiv-original-archive/
+!/skills/pixiv-original-archive/SKILL.md
+!/skills/pixiv-original-archive/agents/
+!/skills/pixiv-original-archive/agents/openai.yaml
+!/skills/pixiv-original-archive/references/
+!/skills/pixiv-original-archive/references/inputs.md
+!/skills/pixiv-original-archive/scripts/
+!/skills/pixiv-original-archive/scripts/archive.py
+!/skills/pixiv-original-archive/scripts/catalog.py
+!/skills/pixiv-original-archive/scripts/inventory.py
+!/skills/pixiv-original-archive/scripts/originals.py
+!/skills/pixiv-original-archive/scripts/storage.py
+!/tests/
+!/tests/test_archive.py
+!/tests/demo.py

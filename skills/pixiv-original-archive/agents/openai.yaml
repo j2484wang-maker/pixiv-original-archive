@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixiv 本地原图归档"
+  short_description: "离线整理已有 Pixiv 插画和漫画，按系列归档并核对缺页和文件完整性"
+  default_prompt: "用 $pixiv-original-archive 核对我的本地图片和导出清单，按系列和标题归档，并生成可检索的离线目录。"
